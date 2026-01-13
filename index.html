@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, 
+        initial-scale=1.0">
+    <title>portfolio website using HTML & css | codehal</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <nav class="navbar">
+        <a href="#" class="logo">portfolio.</a>
+        <ul>
+            <li class="active"><a href="#">home</a></li>
+            <li><a href="About.sec">About</a></li>
+            <li><a href="My projects.sec">My projects</a></li>
+            <li><a href="service.sec">service</a></li>
+            <li><a href="contact.sec">contact</a></li>
+        </ul>
+    </nav>
+
+    <div  class="bars-animation">
+        <div class="bar" style="--i:6;"></div>
+        <div class="bar" style="--i:5;"></div>
+        <div class="bar" style="--i:4;"></div>
+        <div class="bar" style="--i:3;"></div>
+        <div class="bar" style="--i:2;"></div>
+        <div class="bar" style="--i:1;"></div>
+    </div>
+
+    <section class="home">
+        <div class="home-info">
+            <h1>Suresh kumar</h1>
+            <h2> I'a am 
+                <span style="--i:4;" data-text="Backend
+                 Developer">Backend Developer</span>
+                <span style="--i:3;" 
+                data-text="You tube">Youtuber</span>
+                <span style="--i:2;" data-text="Blogger">Blogger</
+                    span>
+                <span style="--i:1;" 
+                data-text="Desinger">Desinger</span>
+            </h2>
+            <p> Experienced Java Developer with 7+ years of 
+         experience in all aspects of the software 
+         development lifecycle, which includes estimating, 
+        technical design implementation, documentation, 
+        testing and deployment, and support of applications 
+         developed for various clients.</p>
+         <div class="btn-sci">
+            <a href="#" class="btn">download CV</a>
+            <div class="sci">
+                <a href="#"><i class="bx bxl-github"></i></a>
+                <a href="#"><i class="bx bxl-linkedin"></i></a>
+                <a href="#"><i class="bx bxl-twitter"></i></a>
+                <a href="#"><i class="bx bxl-youtube"></i></a>    
+            </div>
+         </div>
+        </div>
+        <div class="home-img"> 
+            <div class="img-box">
+                <div class="img-item">
+                  <img src="home.png" alt="">
+              </div>
+            </div>
+        </div>
+    </section>
+    <header>
+        <!--project section starts here-->
+    <div id="projects_sec">
+        <h1 id="tit"><u>My projects</u></h1>    
+    </div>
+     
+    <main id="projects_sec">
+
+       
+        <div id="sd1">
+            <h3>HTML</h3>
+            <p>HTML TUTORIALS <br> 
+                html stands for hyper text markup language
+                it is used to desing web pages using marking language. <br> 
+                Hypertext :<br>
+                Refers to the links (hyperlinks) that connect web pagess,allowing users to
+                Navigate the internet.<br>
+                Markup language :<br> Used "tags" to annotate text and define how content
+                (test,images,links,etc.) should be structured and displayed by a web browser.</p> <br>Output <br><br>
+                <a href="#" target="_blank">View projects</a>
+       </div>
+
+        <div id="sd2">
+             <h3>CSS TUTORIALs</h3>
+            <p>Css TUTORIALs <br> 
+                Cascading style sheets, fondly referred to as CSS, is asimply Degigned language intende to simplify
+                the process of marking. <br> Syntax :<br> the basic structure of a css rule, which consists of a selector (the html 
+                elemrnt to be styled) and a declaration block (containing propertied and their values e.g., color:blue.)<br>
+                selectors : <br> various ways to target html elements, including tag names, class names (.my-class),and IDs(#my-id).</p><br>
+                Output <br><br>
+                <a href="#" target="_blank">View projects</a>
+        </div>
+
+        <div id="sd3">
+             <h3>JAVASCRIPT</h3>
+            <p>JavaScriot <br>
+            Javascript is a versatile programming language used foe web develper, server-side 
+            programming, and more. <br> learning it involved progressing throunh basic intermediate,and advanced topics,
+            uilding a solid foundation before tackling complex concepts. </p> <br> Output <br><br>
+                <a href="#" target="_blank">View projects</a>
+             </div>
+    </main>
+    </header>
+    <form>
+         <form>  
+        <label><span>*</span>Firstname:</label>
+        <input type="text" 
+        placeholder="Enter Your Name" required>
+
+        <label><span>*</span>password:</label>
+        <input type="password" title="must contain at least one number and one uppercase and 
+          lowercase letter, and at least 8 or more characters" 
+          pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{6,}" required>
+
+        <label><span>*</span>email:</label>
+        <input type="Email" 
+        pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.(com|org)$" required>
+        <label><span>*</span>content:</label>
+        <input type="number"
+         placeholder="eg: 1234567890" required name="content" maxlength="10">
+        <label><span>*</span>Gender:</label>
+              <input type="radio">male
+              <input type="radio">female
+        <label><span>*</span>Nation:</label>
+              <input type="checkbox">indian
+              <input type="checkbox">foreigner
+        <label><span>*</span>city:</label>
+        <select>
+            <option>choose your city:</option>
+            <option>trichy</option>
+            <option>chennai</option>
+            <option>madurai</option>
+            <option>namakkal</option>
+        </select>
+
+        <label>Range:</label>
+        <input type="range">
+        <label>Url</label>
+        <input type="Url">
+        <label>fav-color</label>
+        <input type="color">
+        <label>Startdate:</label>
+        <input type="date">
+        <label>startTime</label>
+        <input type="Time"><br><br>
+         
+        <input type="Submit" value="Register" class="b1"><br>
+
+    </form>
+    
+</body>
+</html>
